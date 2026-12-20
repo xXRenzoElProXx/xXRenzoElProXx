@@ -243,44 +243,6 @@ const renzo = {
 
 ---
 
-## 🚀 Desarrollo Local del Portafolio
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/xXRenzoElProXx/portafolio_personal.git
-
-# Instalar dependencias
-npm install
-
-# Iniciar servidor de desarrollo
-npm run dev
-
-# Construir para producción
-npm run build
-
-# Vista previa de producción
-npm run preview
-```
-
-### 📂 Estructura del proyecto:
-
-```
-portafolio/
-├── public/
-│   ├── google3818cb03cfb1e3a6.html  # Verificación Google
-│   ├── robots.txt                   # SEO
-│   └── sitemap.xml                  # Mapa del sitio
-├── src/
-│   ├── main.jsx                     # Componente principal React
-│   └── styles.css                   # Estilos personalizados
-├── images/                          # Assets
-├── index.html                       # HTML con meta tags SEO
-├── package.json
-└── vite.config.js
-```
-
----
-
 <div align="center">
 
 ### 💭 _"El código limpio siempre parece que fue escrito por alguien que se preocupa"_ - Robert C. Martin
